@@ -6,4 +6,7 @@
 Inside the Human Body for
 in-Body Localization Purposes ([Link](/https://essay.utwente.nl/66071/1/Dove_MA_TE.pdf))
 6. **Inductive link design for IMDs:**  Inductive Link Design for Medical Implants ([Link](https://ieeexplore.ieee.org/document/5356376))
+7. ** Impedance matching with resonance: ** High-Efficiency Wireless Power Transfer
+for Biomedical Implants by Optimal
+Resonant Load Transformation ([Link](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6257504))
 
