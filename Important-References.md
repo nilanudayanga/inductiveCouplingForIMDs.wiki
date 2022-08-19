@@ -5,4 +5,5 @@
 5. **Radio propagation inside the human body:** Analysis of Radio Propagation
 Inside the Human Body for
 in-Body Localization Purposes ([Link](/https://essay.utwente.nl/66071/1/Dove_MA_TE.pdf))
+6. **Inductive link design for IMDs:**  Inductive Link Design for Medical Implants ([Link](https://ieeexplore.ieee.org/document/5356376))
 
