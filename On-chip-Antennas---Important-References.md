@@ -1,0 +1,2 @@
+**1. On-Chip Spiral Inductors for RF Applications:** On-Chip Spiral Inductors for RF Applications:
+An Overview ([Link](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.590.8533&rep=rep1&type=pdf))
